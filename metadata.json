@@ -1,0 +1,8 @@
+
+{
+  "name": "SAMU 192 Digital Gestão de Emergências",
+  "description": "Sistema integrado para gestão de emergências do SAMU, com módulos específicos para Médicos, Radio Operadores, Atendentes e Socorristas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
